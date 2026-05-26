@@ -1,0 +1,17 @@
+{
+  "name": "neo-design-patterns-hw-06",
+  "version": "1.0.0",
+  "description": "Decorator & Proxy patterns simulation in TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.7"
+  }
+}
